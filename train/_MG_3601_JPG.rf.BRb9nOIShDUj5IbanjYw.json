@@ -1,0 +1,905 @@
+{
+  "flags": {},
+  "shapes": [
+    {
+      "label": "healthy",
+      "points": [
+        [
+          873.2245483398438,
+          1392.3111572265625
+        ],
+        [
+          928.8076171875,
+          1443.7794189453125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          786.268310546875,
+          1439.9912109375
+        ],
+        [
+          840.5277709960938,
+          1490.2451171875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          742.341552734375,
+          1811.173095703125
+        ],
+        [
+          787.0907592773438,
+          1857.7882080078125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1622.97412109375,
+          398.3322448730469
+        ],
+        [
+          1658.9534912109375,
+          453.8622741699219
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1552.5465087890625,
+          326.9041748046875
+        ],
+        [
+          1603.8985595703125,
+          384.61541748046875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1649.17578125,
+          796.1256713867188
+        ],
+        [
+          1696.0,
+          854.4970703125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          891.7098999023438,
+          188.4796600341797
+        ],
+        [
+          948.226806640625,
+          239.087890625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          632.088134765625,
+          1749.0091552734375
+        ],
+        [
+          686.422119140625,
+          1802.1337890625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1594.36328125,
+          666.138427734375
+        ],
+        [
+          1642.427978515625,
+          712.4992065429688
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          465.84027099609375,
+          1821.3123779296875
+        ],
+        [
+          513.196044921875,
+          1876.60302734375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          617.9340209960938,
+          1856.863037109375
+        ],
+        [
+          673.4591064453125,
+          1911.4010009765625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          815.1903686523438,
+          1373.5400390625
+        ],
+        [
+          866.3150024414062,
+          1427.0084228515625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1576.5709228515625,
+          268.25811767578125
+        ],
+        [
+          1634.290283203125,
+          328.0707092285156
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          621.1299438476562,
+          2295.53662109375
+        ],
+        [
+          671.5608520507812,
+          2357.343017578125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          253.86868286132812,
+          266.4649353027344
+        ],
+        [
+          307.9914855957031,
+          323.0542297363281
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1049.24462890625,
+          2269.6865234375
+        ],
+        [
+          1109.367919921875,
+          2330.0791015625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1123.39990234375,
+          1908.576171875
+        ],
+        [
+          1187.4345703125,
+          1967.1658935546875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1001.2071533203125,
+          283.0171203613281
+        ],
+        [
+          1053.0089111328125,
+          329.1557312011719
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1318.91650390625,
+          1532.5888671875
+        ],
+        [
+          1380.955322265625,
+          1588.571044921875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          237.5478057861328,
+          524.1192626953125
+        ],
+        [
+          294.0846862792969,
+          575.4390258789062
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          21.397268295288086,
+          1509.63525390625
+        ],
+        [
+          76.9779281616211,
+          1562.09912109375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          609.4189453125,
+          478.38226318359375
+        ],
+        [
+          665.5184326171875,
+          533.3165893554688
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1542.5992431640625,
+          2006.347412109375
+        ],
+        [
+          1605.1529541015625,
+          2068.380859375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          72.52970886230469,
+          2323.731201171875
+        ],
+        [
+          134.25733947753906,
+          2384.646484375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1031.675048828125,
+          2180.718994140625
+        ],
+        [
+          1090.0045166015625,
+          2239.980712890625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          685.6405029296875,
+          1740.3590087890625
+        ],
+        [
+          734.37646484375,
+          1789.8126220703125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          913.9910888671875,
+          2358.18212890625
+        ],
+        [
+          965.143798828125,
+          2416.731201171875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          480.14520263671875,
+          2404.745849609375
+        ],
+        [
+          541.733642578125,
+          2465.41845703125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          423.14324951171875,
+          1042.150634765625
+        ],
+        [
+          481.3056640625,
+          1094.5517578125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1269.475341796875,
+          2125.276123046875
+        ],
+        [
+          1328.050537109375,
+          2185.74072265625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          473.0115051269531,
+          745.1034545898438
+        ],
+        [
+          521.628662109375,
+          791.59375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          0.4622363746166229,
+          271.0128479003906
+        ],
+        [
+          33.40984344482422,
+          328.2301940917969
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1610.576171875,
+          2244.376220703125
+        ],
+        [
+          1667.29296875,
+          2303.909423828125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1285.351806640625,
+          2416.715087890625
+        ],
+        [
+          1339.513916015625,
+          2476.896484375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1332.733154296875,
+          2194.521728515625
+        ],
+        [
+          1388.3873291015625,
+          2254.904541015625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          239.3589630126953,
+          972.5822143554688
+        ],
+        [
+          301.6365966796875,
+          1031.4183349609375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          533.1259155273438,
+          1861.466796875
+        ],
+        [
+          589.0777587890625,
+          1917.4910888671875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          959.8771362304688,
+          720.8397216796875
+        ],
+        [
+          1028.6297607421875,
+          774.01904296875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          0.0,
+          2153.87451171875
+        ],
+        [
+          28.408973693847656,
+          2209.451904296875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          503.6083679199219,
+          1915.84765625
+        ],
+        [
+          554.7910766601562,
+          1974.5452880859375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1328.7218017578125,
+          1830.697021484375
+        ],
+        [
+          1374.99755859375,
+          1878.3629150390625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          565.87255859375,
+          509.75054931640625
+        ],
+        [
+          615.6549072265625,
+          564.146484375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1006.2793579101562,
+          650.4454345703125
+        ],
+        [
+          1068.2579345703125,
+          734.370849609375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1305.0318603515625,
+          1785.424560546875
+        ],
+        [
+          1355.255126953125,
+          1839.8499755859375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          370.5726013183594,
+          2210.331298828125
+        ],
+        [
+          432.7547607421875,
+          2269.306640625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1486.9715576171875,
+          142.76600646972656
+        ],
+        [
+          1514.4013671875,
+          167.4834747314453
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "unhealthy",
+      "points": [
+        [
+          503.6083679199219,
+          1915.84765625
+        ],
+        [
+          554.7910766601562,
+          1974.5452880859375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "unhealthy",
+      "points": [
+        [
+          1328.7218017578125,
+          1830.697021484375
+        ],
+        [
+          1374.99755859375,
+          1878.3629150390625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          563.6124267578125,
+          479.73016357421875
+        ],
+        [
+          668.6203002929688,
+          567.8553466796875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1486.046875,
+          145.82533264160156
+        ],
+        [
+          1515.0478515625,
+          172.13589477539062
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "unhealthy",
+      "points": [
+        [
+          533.1259155273438,
+          1861.466796875
+        ],
+        [
+          589.0777587890625,
+          1917.4910888671875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          315.4083557128906,
+          60.97389221191406
+        ],
+        [
+          342.3594055175781,
+          84.69117736816406
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          564.7391357421875,
+          510.1025695800781
+        ],
+        [
+          616.1538696289062,
+          563.2716064453125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1189.666015625,
+          1960.5091552734375
+        ],
+        [
+          1214.1868896484375,
+          1982.0572509765625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          958.9232788085938,
+          652.1514892578125
+        ],
+        [
+          1069.29638671875,
+          777.2913818359375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1404.7530517578125,
+          2448.995361328125
+        ],
+        [
+          1456.2003173828125,
+          2493.466796875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "_MG_3601_JPG.rf.BRb9nOIShDUj5IbanjYw.JPG",
+  "imageData": null,
+  "imageHeight": 2544,
+  "imageWidth": 1696
+}

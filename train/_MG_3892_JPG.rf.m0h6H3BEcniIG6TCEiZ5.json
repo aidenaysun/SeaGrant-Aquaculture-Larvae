@@ -1,0 +1,121 @@
+{
+  "flags": {},
+  "shapes": [
+    {
+      "label": "healthy",
+      "points": [
+        [
+          659.4655151367188,
+          2392.63525390625
+        ],
+        [
+          723.6549072265625,
+          2461.426025390625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1165.2099609375,
+          1703.3463134765625
+        ],
+        [
+          1232.114013671875,
+          1782.4095458984375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1405.705810546875,
+          1625.6529541015625
+        ],
+        [
+          1469.9757080078125,
+          1696.06103515625
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          907.0333251953125,
+          2435.348388671875
+        ],
+        [
+          970.6199951171875,
+          2501.371826171875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          1325.755859375,
+          1683.8946533203125
+        ],
+        [
+          1392.7783203125,
+          1750.6937255859375
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          267.91436767578125,
+          1951.0418701171875
+        ],
+        [
+          344.8719482421875,
+          2032.836669921875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "healthy",
+      "points": [
+        [
+          0.6271480321884155,
+          1338.5848388671875
+        ],
+        [
+          49.89944839477539,
+          1408.0909423828125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "_MG_3892_JPG.rf.m0h6H3BEcniIG6TCEiZ5.JPG",
+  "imageData": null,
+  "imageHeight": 2544,
+  "imageWidth": 1696
+}
