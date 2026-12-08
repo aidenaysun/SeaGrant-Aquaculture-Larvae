@@ -4,12 +4,12 @@ from pathlib import Path
 from PIL import Image, ImageOps
 from rfdetr import RFDETRSmall
 
-model = RFDETRSmall(pretrain_weights="weights/weights.pt")
+model = RFDETRSmall(preannotated_images_weights="weights/weights.pt")
 classes = {"healthy", "unhealthy"}
 class_by_id = {1: "healthy", 2: "unhealthy"}
 
 images = sorted(
-    path for path in Path("train").iterdir()
+    path for path in Path("annotated_images").iterdir()
     if path.suffix.lower() in {".jpg", ".jpeg", ".png"}
 )
 

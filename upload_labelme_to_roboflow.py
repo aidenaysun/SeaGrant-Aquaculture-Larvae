@@ -94,7 +94,7 @@ def main():
     parser.add_argument("--workspace", required=True)
     parser.add_argument("--project", required=True)
     parser.add_argument("--job", help="Existing annotation job ID")
-    parser.add_argument("--folder", type=Path, default=Path("train"))
+    parser.add_argument("--folder", type=Path, default=Path("annotated_images"))
     parser.add_argument("--expected", type=int, default=100)
     parser.add_argument("--upload", action="store_true", help="Write annotations to Roboflow")
     parser.add_argument("--offset", type=int, default=0, help="Skip this many sorted images")
