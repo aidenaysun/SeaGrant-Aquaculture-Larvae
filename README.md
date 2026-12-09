@@ -92,12 +92,3 @@ uv run python upload_labelme_to_roboflow.py "${rf_args[@]}" --upload --offset 1
 ```
 
 The script converts Labelme rectangles to Pascal VOC XML and attaches the annotations to the existing image IDs. It skips images that Roboflow reports as already annotated. Compare any skipped images against your reviewed local copies if you expected changes. The upload leaves images in the annotation job for the project’s normal review or Dataset approval step.
-
-## Common issues
-
-| Symptom | What to check |
-| --- | --- |
-| A photo has no boxes in Labelme | Check that its image and same-stem JSON are in the same folder. |
-| The generator reports an unexpected class ID | Verify the class mapping for the exact checkpoint you loaded. |
-| The uploader reports missing or ambiguous matches | Check that you selected the right job and kept the filenames from your download. |
-| The job count updated but the Dataset count did not | The uploader saves to the annotation job. Dataset membership changes when the images are added through the project’s review workflow. |
