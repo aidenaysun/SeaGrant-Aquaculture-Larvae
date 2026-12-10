@@ -1,0 +1,6163 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3844_JPG.rf.xmiBa3udoFVFjXV3pQrO_x1376_y0_320x320.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.93749999,
+              "y": 74.37499991,
+              "width": 14.68749992,
+              "height": 15.31249977,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.06249992,
+              "y": 55.93750021,
+              "width": 18.12499989,
+              "height": 16.87499993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 16.87500008,
+              "y": 62.81250042,
+              "width": 16.87500019,
+              "height": 16.87499993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 25.62499983,
+              "y": 4e-07,
+              "width": 16.5625,
+              "height": 16.87499992,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 23.12812478,
+              "y": 44.17812536,
+              "width": 15.20937502,
+              "height": 16.30624977,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.53125001,
+              "y": 37.65937499,
+              "width": 14.89687483,
+              "height": 14.21249961,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.75000004,
+              "y": 53.77499965,
+              "width": 12.29687503,
+              "height": 12.47500008,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3788_JPG.rf.otvxEFgSb2kEigkGtDk6_x1230_y205_256x256.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.74999953,
+              "y": 23.4375,
+              "width": 21.87500038,
+              "height": 18.3593749,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 55.85937465,
+              "y": 1e-08,
+              "width": 18.35937523,
+              "height": 17.57812475,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.15625006,
+              "y": 3.51562515,
+              "width": 14.84374994,
+              "height": 19.92187519,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 48.4374996,
+              "y": 78.12500012,
+              "width": 19.53124995,
+              "height": 19.53124995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.68749972,
+              "y": 61.32812518,
+              "width": 19.53124995,
+              "height": 20.31249976,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 94.5312503,
+              "y": 50.39062516,
+              "width": 5.4687497,
+              "height": 20.31249976,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 99.6562506,
+              "y": 68.71874992,
+              "width": 0.34374941,
+              "height": 17.85546879,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.18750007,
+              "y": 76.56250017,
+              "width": 19.53124995,
+              "height": 20.31249976,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3702_JPG.rf.PKyrmNBtrJC1hsgMQ1zv_x382_y1735_640x640.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 29.84374985,
+              "y": 24.99999996,
+              "width": 7.18750013,
+              "height": 7.96875007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 42.0312501,
+              "y": 5.93750009,
+              "width": 6.40624992,
+              "height": 7.50000019,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 32.65625009,
+              "y": 92.03124997,
+              "width": 7.50000006,
+              "height": 7.0312499,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.46874989,
+              "y": 66.56249998,
+              "width": 7.18750013,
+              "height": 7.50000019,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.53124999,
+              "y": 73.12500019,
+              "width": 7.03125004,
+              "height": 7.65624989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 46.40624984,
+              "y": 46.24999996,
+              "width": 7.18750013,
+              "height": 7.50000019,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 57.34374987,
+              "y": 43.75000002,
+              "width": 7.18750013,
+              "height": 8.75000015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 4.37499986,
+              "y": 55.78124999,
+              "width": 7.03125004,
+              "height": 7.65624989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.78124994,
+              "y": 86.40624992,
+              "width": 7.96875007,
+              "height": 8.12500017,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 14.99999996,
+              "y": 83.59375001,
+              "width": 7.50000006,
+              "height": 8.75000015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3851_JPG.rf.AxuUvwerLq2Ttmg4Dc3K_x1440_y254_256x256.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 33.20312513,
+              "y": 27.34375043,
+              "width": 20.31249976,
+              "height": 22.26562462,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 65.62499997,
+              "y": 40.62500006,
+              "width": 19.14062471,
+              "height": 18.75000047,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.71093753,
+              "y": 1.56249966,
+              "width": 20.96093754,
+              "height": 20.39843794,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3576_JPG.rf.nbg7lNw3WV3cKshWgg2d_x1536_y0_480x480.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.37500003,
+              "y": 81.66666668,
+              "width": 12.29166672,
+              "height": 10.6250001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 9.37500018,
+              "y": 58.12499984,
+              "width": 13.12500003,
+              "height": 10.00000007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 13.12500034,
+              "y": 31.87499995,
+              "width": 11.04166649,
+              "height": 11.04166667,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.16666668,
+              "y": 5.83333317,
+              "width": 11.8749998,
+              "height": 10.6250001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 71.87500003,
+              "y": 51.87499991,
+              "width": 13.12500003,
+              "height": 10.83333321,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.62499976,
+              "y": 21.87499987,
+              "width": 12.50000018,
+              "height": 12.29166672,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 78.74999997,
+              "y": 92.50000024,
+              "width": 11.45833341,
+              "height": 7.49999976,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.62500006,
+              "y": 92.50000006,
+              "width": 10.6250001,
+              "height": 7.49999994,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 56.87499992,
+              "y": 71.87500007,
+              "width": 11.04166649,
+              "height": 10.00000007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.04166633,
+              "y": 64.99999995,
+              "width": 11.66666687,
+              "height": 10.41666664,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3776_JPG.rf.wMQegwr2p7FFeH6qaEQO_x384_y768_480x480.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.45833344,
+              "y": 60.20833366,
+              "width": 9.37500005,
+              "height": 11.8749998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 92.49999976,
+              "y": 1.87499984,
+              "width": 7.50000024,
+              "height": 10.83333356,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 53.33333331,
+              "y": 85.41666668,
+              "width": 11.45833323,
+              "height": 11.04166649,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 61.2500002,
+              "y": 0.0,
+              "width": 10.20833318,
+              "height": 5.20833308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.45833331,
+              "y": 21.0416665,
+              "width": 10.20833318,
+              "height": 10.20833318,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 37.19583325,
+              "y": 0.62500014,
+              "width": 11.45833323,
+              "height": 10.6250001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.4875002,
+              "y": 22.1333332,
+              "width": 10.20833318,
+              "height": 11.45833341,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.45833334,
+              "y": 17.91666646,
+              "width": 10.41666664,
+              "height": 11.66666687,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 99.79166662,
+              "y": 36.66666672,
+              "width": 0.20833338,
+              "height": 11.04166649,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 36.04166673,
+              "y": 11.66666636,
+              "width": 8.75000002,
+              "height": 9.79166679,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3639_JPG.rf.mGXWQxHjhksllSi6Ytw0_x277_y1520_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 92.67578125,
+              "y": 20.80078117,
+              "width": 4.78515618,
+              "height": 5.37109379,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.40234378,
+              "y": 13.57421875,
+              "width": 4.49218758,
+              "height": 5.37109379,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 51.4648437,
+              "y": 3.51562496,
+              "width": 4.78515618,
+              "height": 5.07812511,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.16796867,
+              "y": 72.16796872,
+              "width": 5.76171877,
+              "height": 5.85937508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.04296887,
+              "y": 67.57812516,
+              "width": 4.78515618,
+              "height": 5.56640616,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.71875007,
+              "y": 54.60058603,
+              "width": 4.79199218,
+              "height": 4.8720703,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3788_JPG.rf.otvxEFgSb2kEigkGtDk6_x1065_y478_256x256.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.45312516,
+              "y": 40.62500009,
+              "width": 21.09374991,
+              "height": 19.14062471,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.60937517,
+              "y": 92.18750031,
+              "width": 19.92187519,
+              "height": 7.81249969,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.37499956,
+              "y": 1.17187496,
+              "width": 19.92187519,
+              "height": 22.65624986,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 13.28125015,
+              "y": 41.79687515,
+              "width": 20.70312467,
+              "height": 19.14062471,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 97.65625028,
+              "y": 76.56249974,
+              "width": 2.34374972,
+              "height": 19.53124995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 96.48437506,
+              "y": 36.71875003,
+              "width": 3.51562494,
+              "height": 17.18749985,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.5976566,
+              "y": 59.97265639,
+              "width": 15.78515629,
+              "height": 17.70312493,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 256,
+            "original_height": 256,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.26562474,
+              "y": 37.89062476,
+              "width": 20.31250043,
+              "height": 17.57812509,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3567_JPG.rf.tSUbUTwjr2xvUBR84J6D_x208_y805_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 59.47265632,
+              "y": 9.17968747,
+              "width": 5.66406247,
+              "height": 6.54296875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 28.41796873,
+              "y": 10.15625006,
+              "width": 6.05468754,
+              "height": 5.85937508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 46.97265625,
+              "y": 46.58203122,
+              "width": 6.05468754,
+              "height": 6.83593743,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.90625007,
+              "y": 42.38281253,
+              "width": 6.24999999,
+              "height": 6.54296875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 14.55078124,
+              "y": 91.79687501,
+              "width": 5.76171878,
+              "height": 6.64062506,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.34765636,
+              "y": 7.71484382,
+              "width": 4.78515618,
+              "height": 5.85937508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 65.7226563,
+              "y": 49.41406245,
+              "width": 6.83593752,
+              "height": 7.61718741,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 83.49609376,
+              "y": 79.6875001,
+              "width": 6.44531244,
+              "height": 7.32421873,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.83593742,
+              "y": 40.23437496,
+              "width": 4.68750003,
+              "height": 5.56640616,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3716_JPG.rf.3qz9RSGglnHV58FebgkI_x672_y638_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 55.46875001,
+              "y": 61.71875001,
+              "width": 4.10156251,
+              "height": 4.29687488,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 91.11328123,
+              "y": 84.17968749,
+              "width": 4.9804688,
+              "height": 4.58984381,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.11328127,
+              "y": 63.96484376,
+              "width": 5.07812494,
+              "height": 5.07812511,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.17968749,
+              "y": 86.71875005,
+              "width": 5.17578125,
+              "height": 5.4687501,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 58.2031251,
+              "y": 96.2890624,
+              "width": 4.29687496,
+              "height": 3.71093759,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 18.35937497,
+              "y": 28.51562495,
+              "width": 4.39453127,
+              "height": 4.39453119,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.57812499,
+              "y": 47.55859372,
+              "width": 4.88281249,
+              "height": 4.88281249,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 49.70703132,
+              "y": 44.04296868,
+              "width": 4.88281249,
+              "height": 5.17578117,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 35.15625008,
+              "y": 70.01953134,
+              "width": 4.78515618,
+              "height": 5.17578117,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 11.91406253,
+              "y": 29.58984373,
+              "width": 4.68750003,
+              "height": 5.07812511,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3677_JPG.rf.tI3xqeenyCKZ3c6xlXmg_x1216_y0_480x480.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 26.04166657,
+              "y": 81.6666665,
+              "width": 10.41666664,
+              "height": 10.83333356,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 44.79166649,
+              "y": 80.20833361,
+              "width": 10.6250001,
+              "height": 11.04166649,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.70833338,
+              "y": 79.58333349,
+              "width": 11.87500015,
+              "height": 10.20833318,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.75000013,
+              "y": 23.54166667,
+              "width": 10.41666664,
+              "height": 12.08333326,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 15.83333339,
+              "y": 59.16666633,
+              "width": 9.16666659,
+              "height": 10.00000025,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3415_JPG.rf.yp9tLgn0n9XyQOQQsyGX_x640_y640_800x800.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 51.11999999,
+              "y": 38.16249994,
+              "width": 9.25499992,
+              "height": 8.74374994,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.18499992,
+              "y": 30.14124997,
+              "width": 8.79250008,
+              "height": 8.54000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.7912501,
+              "y": 18.84625012,
+              "width": 5.66124991,
+              "height": 5.37124991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.93750003,
+              "y": 1.98875004,
+              "width": 7.10875008,
+              "height": 4.77875009,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 88.64124993,
+              "y": 74.19750008,
+              "width": 6.18125008,
+              "height": 6.82499995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 11.34750011,
+              "y": 11.3474999,
+              "width": 5.07499995,
+              "height": 4.62875012,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3639_JPG.rf.mGXWQxHjhksllSi6Ytw0_x672_y1520_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 95.50781251,
+              "y": 25.68359366,
+              "width": 4.39453127,
+              "height": 5.27343748,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.72656256,
+              "y": 6.73828119,
+              "width": 5.3710937,
+              "height": 5.56640616,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 54.1015625,
+              "y": 20.80078117,
+              "width": 4.78515618,
+              "height": 5.37109379,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 48.82812503,
+              "y": 13.57421875,
+              "width": 4.49218758,
+              "height": 5.37109379,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 12.89062495,
+              "y": 3.51562496,
+              "width": 4.78515618,
+              "height": 5.07812511,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 8.59374991,
+              "y": 72.16796872,
+              "width": 5.76171877,
+              "height": 5.85937508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.13574212,
+              "y": 40.62207034,
+              "width": 6.3701172,
+              "height": 6.07421887,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 30.14453132,
+              "y": 54.60058603,
+              "width": 4.79199218,
+              "height": 4.8720703,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3561_JPG.rf.ZjCBCkOntZEdzDp5Qk6y_x0_y253_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.07812491,
+              "y": 37.69531243,
+              "width": 5.27343756,
+              "height": 5.76171877,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.35156255,
+              "y": 32.91015613,
+              "width": 6.05468754,
+              "height": 6.15234376,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.62890626,
+              "y": 40.62499997,
+              "width": 6.05468754,
+              "height": 6.44531244,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.7070312,
+              "y": 32.03125009,
+              "width": 6.05468754,
+              "height": 6.93359374,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 14.84374999,
+              "y": 75.00000013,
+              "width": 5.66406247,
+              "height": 7.71484372,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 92.96874997,
+              "y": 52.34375014,
+              "width": 4.39453127,
+              "height": 5.56640616,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.83203119,
+              "y": 69.67871086,
+              "width": 4.09277345,
+              "height": 6.49121102,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 6.64062497,
+              "y": 46.67968742,
+              "width": 5.66406247,
+              "height": 6.73828137,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 4.95996086,
+              "y": 71.79882803,
+              "width": 3.33398438,
+              "height": 5.25683589,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3844_JPG.rf.xmiBa3udoFVFjXV3pQrO_x814_y1904_640x640.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 99.53124992,
+              "y": 4.84374999,
+              "width": 0.46875009,
+              "height": 9.53124983,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.56250011,
+              "y": 10.93749991,
+              "width": 7.81249998,
+              "height": 7.81249998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.21875003,
+              "y": 18.75000008,
+              "width": 8.12499991,
+              "height": 8.28124987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.34374994,
+              "y": 30.15625007,
+              "width": 7.03125003,
+              "height": 8.90624985,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.93749993,
+              "y": 64.6874998,
+              "width": 8.12499991,
+              "height": 8.75000015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.35312511,
+              "y": 50.1562501,
+              "width": 8.28125,
+              "height": 9.53124983,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.21875003,
+              "y": 18.75000008,
+              "width": 8.12499991,
+              "height": 8.28124987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 61.13593746,
+              "y": 57.5000002,
+              "width": 8.59531263,
+              "height": 7.74999986,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 61.1374999,
+              "y": 65.59687506,
+              "width": 6.9812501,
+              "height": 7.13281234,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3610_JPG.rf.Pi257v2I82Q0ctroUUva_x1056_y1698_640x640.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 90.61406265,
+              "y": 45.16718777,
+              "width": 8.12499991,
+              "height": 9.53124983,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.71875001,
+              "y": 2.34374977,
+              "width": 9.84374989,
+              "height": 9.37500013,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 8.75000003,
+              "y": 39.09374989,
+              "width": 8.59374993,
+              "height": 7.50000019,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.78124986,
+              "y": 33.28125009,
+              "width": 7.03125003,
+              "height": 8.43749996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.34375003,
+              "y": 28.43750012,
+              "width": 9.06249995,
+              "height": 9.37500013,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 18.75000002,
+              "y": 32.6562501,
+              "width": 8.43750009,
+              "height": 9.68749993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 1.40624994,
+              "y": 67.03124974,
+              "width": 8.28125,
+              "height": 8.12500017,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 26.23437502,
+              "y": 74.92031239,
+              "width": 8.49062491,
+              "height": 9.10937513,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 1.89062504,
+              "y": 90.17187482,
+              "width": 8.58124987,
+              "height": 8.19375018,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3565_JPG.rf.4pyHa7ZqY1GMBQtC2iSU_x0_y0_800x800.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.37250006,
+              "y": 17.83624985,
+              "width": 6.73500002,
+              "height": 9.42625013,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 1.37499988,
+              "y": 88.7499999,
+              "width": 6.00000004,
+              "height": 6.37500006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 31.50000008,
+              "y": 77.75000005,
+              "width": 7.37500003,
+              "height": 7.00000012,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.49999998,
+              "y": 58.3750002,
+              "width": 6.00000004,
+              "height": 6.12499991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 71.87500003,
+              "y": 90.67624992,
+              "width": 6.625,
+              "height": 7.24999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 78.64624993,
+              "y": 90.00000018,
+              "width": 7.75000005,
+              "height": 7.62499987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.92500009,
+              "y": 18.11874992,
+              "width": 4.80374998,
+              "height": 6.43374992,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3688_JPG.rf.djwmWsjkQUPnJ9REfPwq_x0_y0_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.82421872,
+              "y": 53.125,
+              "width": 4.9804688,
+              "height": 4.78515618,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 55.56640624,
+              "y": 43.45703121,
+              "width": 5.17578125,
+              "height": 5.4687501,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 64.84375001,
+              "y": 73.53515636,
+              "width": 4.88281249,
+              "height": 5.17578117,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.31249993,
+              "y": 35.35156251,
+              "width": 4.9804688,
+              "height": 6.05468745,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 42.57812497,
+              "y": 21.09375015,
+              "width": 5.56640632,
+              "height": 5.56640616,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 4.39453128,
+              "y": 94.43359366,
+              "width": 5.17578125,
+              "height": 5.37109379,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3603_JPG.rf.pmC04KihmwuBloS5I3rw_x512_y1904_640x640.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 61.09375005,
+              "y": 0.4687501,
+              "width": 9.53124997,
+              "height": 9.53124983,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 78.75000006,
+              "y": 15.62499997,
+              "width": 8.75000002,
+              "height": 9.06249995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.31250005,
+              "y": 53.43750011,
+              "width": 9.21875004,
+              "height": 9.68749993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 17.18749999,
+              "y": 46.56250011,
+              "width": 9.84374989,
+              "height": 10.46875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 78.88906239,
+              "y": 76.34218748,
+              "width": 13.83593752,
+              "height": 15.06406267,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.31250005,
+              "y": 53.43750011,
+              "width": 9.21875004,
+              "height": 9.68749993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3924_JPG.rf.LTEwG1UgB8Hg7HZ9ao8r_x0_y0_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.44921865,
+              "y": 24.02343745,
+              "width": 5.27343748,
+              "height": 4.9804688,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.11328133,
+              "y": 37.50000011,
+              "width": 6.15234376,
+              "height": 5.85937492,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.73046874,
+              "y": 13.9648438,
+              "width": 6.15234376,
+              "height": 5.46875001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 54.29687497,
+              "y": 24.51171875,
+              "width": 5.85937508,
+              "height": 4.19921882,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.17578129,
+              "y": 47.65624999,
+              "width": 5.37109379,
+              "height": 5.17578125,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3572_JPG.rf.iipHPyEBo1BT0Q3TIj7P_x672_y1464_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 2.53906254,
+              "y": 23.73046873,
+              "width": 5.76171878,
+              "height": 5.66406247,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 1e-08,
+              "y": 4.19921867,
+              "width": 4.10156249,
+              "height": 6.05468745,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 36.5234375,
+              "y": 5.95703124,
+              "width": 5.85937492,
+              "height": 5.95703115,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.46875005,
+              "y": 55.9570312,
+              "width": 6.3476563,
+              "height": 5.66406247,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 30.46875004,
+              "y": 9.76562494,
+              "width": 4.9804688,
+              "height": 5.76171877,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.83203131,
+              "y": 30.07812488,
+              "width": 5.95703123,
+              "height": 6.64062506,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.80078126,
+              "y": 13.76953127,
+              "width": 6.15234368,
+              "height": 6.15234376,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.35156254,
+              "y": 47.07031252,
+              "width": 6.05468754,
+              "height": 5.85937508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 15.13671874,
+              "y": 84.86328128,
+              "width": 5.95703123,
+              "height": 6.05468745,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 49.90234368,
+              "y": 75.1953126,
+              "width": 5.27343756,
+              "height": 6.15234376,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3717_JPG.rf.j5i1Z1wNbvI53Px4L1M6_x345_y980_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 30.66406254,
+              "y": 38.4765626,
+              "width": 4.49218758,
+              "height": 4.88281249,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.35156245,
+              "y": 44.04296887,
+              "width": 5.17578125,
+              "height": 4.4921875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.11425784,
+              "y": 62.90820297,
+              "width": 4.58105467,
+              "height": 3.37011729,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 91.50390627,
+              "y": 44.62890611,
+              "width": 5.3710937,
+              "height": 4.9804688,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.46093757,
+              "y": 46.97265617,
+              "width": 5.07812494,
+              "height": 6.05468745,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 13.67187506,
+              "y": 61.52343757,
+              "width": 5.07812494,
+              "height": 5.17578117,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.26562507,
+              "y": 33.69140616,
+              "width": 4.0039062,
+              "height": 4.10156251,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.74609377,
+              "y": 11.62109379,
+              "width": 4.0039062,
+              "height": 4.4921875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3549_JPG.rf.HjvWFgljuQKOQgjv39hp_x329_y735_320x320.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 75.93749976,
+              "y": 46.56249982,
+              "width": 17.81250023,
+              "height": 17.18750011,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 16.87500016,
+              "y": 0.62500011,
+              "width": 14.68749992,
+              "height": 16.25000034,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": -1e-08,
+              "y": 26.87499977,
+              "width": 11.56249985,
+              "height": 16.56249973,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 42.50000011,
+              "y": 41.24999976,
+              "width": 15.31249977,
+              "height": 17.50000031,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.12499993,
+              "y": 20.31250015,
+              "width": 15.93750015,
+              "height": 15.93750015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 49.99999989,
+              "y": 16.87499966,
+              "width": 13.12500003,
+              "height": 16.25000034,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3576_JPG.rf.nbg7lNw3WV3cKshWgg2d_x2193_y88_320x320.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 0.0,
+              "width": 0.31249988,
+              "height": 8.12499993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 40.93750034,
+              "y": 41.87499978,
+              "width": 17.8124997,
+              "height": 16.5625,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.12499991,
+              "y": 83.12499995,
+              "width": 17.50000031,
+              "height": 14.37500026,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.49999979,
+              "y": 67.1874998,
+              "width": 20.62499982,
+              "height": 17.50000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 55.00000015,
+              "y": 47.1875001,
+              "width": 15.31249977,
+              "height": 15.93750015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.00000002,
+              "y": 43.12500001,
+              "width": 25.00000009,
+              "height": 18.43750008,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3560_JPG.rf.wrf1egS4bRfDe3yuRZe5_x672_y819_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": -0.0,
+              "y": 93.55468742,
+              "width": 4.78515633,
+              "height": 6.44531258,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 59.37499989,
+              "width": 1.75781256,
+              "height": 7.03125005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.03515629,
+              "y": 90.62500001,
+              "width": 6.83593752,
+              "height": 7.03125005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 35.05859377,
+              "y": 47.46093759,
+              "width": 7.12890628,
+              "height": 7.81250003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 28.71093755,
+              "y": 6.9335938,
+              "width": 6.64062506,
+              "height": 7.12890636,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.28125004,
+              "y": 60.35156236,
+              "width": 6.44531244,
+              "height": 7.42187504,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.75390628,
+              "y": 6.34765632,
+              "width": 5.85937492,
+              "height": 6.54296875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.92968758,
+              "y": 82.42187499,
+              "width": 5.95703123,
+              "height": 7.81250003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.6484375,
+              "y": 71.97265635,
+              "width": 6.05468754,
+              "height": 6.83593743,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 81.8359375,
+              "width": 4.68749994,
+              "height": 4.9804688,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3821_JPG.rf.hulxYlBdcRi82u3ttAJ6_x672_y643_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.30957028,
+              "y": 45.79199234,
+              "width": 7.22656242,
+              "height": 8.39843739,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.21484374,
+              "y": 34.96093743,
+              "width": 5.46875001,
+              "height": 5.95703115,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 58.30078132,
+              "y": 41.40429679,
+              "width": 5.95703123,
+              "height": 6.44531244,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 60.64453134,
+              "y": 62.79296884,
+              "width": 6.73828121,
+              "height": 7.22656242,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.1679688,
+              "y": 69.92187507,
+              "width": 5.46875001,
+              "height": 6.15234376,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 8.20312492,
+              "y": 63.57421869,
+              "width": 4.9804688,
+              "height": 5.95703115,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 95.11718759,
+              "y": 72.16796882,
+              "width": 4.78515618,
+              "height": 5.76171878,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3844_JPG.rf.xmiBa3udoFVFjXV3pQrO_x0_y1510_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.73828126,
+              "y": 6.73828121,
+              "width": 4.88281249,
+              "height": 5.17578117,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 48.73046873,
+              "y": 0.19531246,
+              "width": 6.93359383,
+              "height": 5.4687501,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.84375005,
+              "y": 0.0,
+              "width": 4.9804688,
+              "height": 2.92968751,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 64.25195308,
+              "y": 61.81054676,
+              "width": 5.95703123,
+              "height": 7.03125005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 96.67968748,
+              "y": 18.55468745,
+              "width": 3.32031252,
+              "height": 5.37109379,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.25781252,
+              "y": 53.90624995,
+              "width": 4.58984372,
+              "height": 4.9804688,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.31249997,
+              "y": 47.16796883,
+              "width": 5.56640632,
+              "height": 5.56640616,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.13281253,
+              "y": 0.68359363,
+              "width": 5.17578125,
+              "height": 5.07812511,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 50.09765632,
+              "y": 85.83984374,
+              "width": 7.12890628,
+              "height": 5.85937508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3677_JPG.rf.tI3xqeenyCKZ3c6xlXmg_x0_y1649_800x800.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 37.49999991,
+              "y": 21.25000007,
+              "width": 5.7500001,
+              "height": 5.75,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.94999988,
+              "y": 46.82500014,
+              "width": 5.7500001,
+              "height": 6.24999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.50000004,
+              "y": 43.24999993,
+              "width": 6.625,
+              "height": 6.12499991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.75,
+              "y": 4.375,
+              "width": 5.37500009,
+              "height": 5.87500007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 93.24999988,
+              "y": 75.75000013,
+              "width": 5.37500009,
+              "height": 5.49999985,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 28.99999992,
+              "y": 9.12500017,
+              "width": 5.62500003,
+              "height": 5.12499994,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.00000003,
+              "y": 73.12499997,
+              "width": 6.49999992,
+              "height": 6.37500006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 46.52375012,
+              "y": 73.34999992,
+              "width": 7.24999996,
+              "height": 6.24999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.00000003,
+              "y": 73.12499997,
+              "width": 6.49999992,
+              "height": 6.37500006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 93.24999988,
+              "y": 75.75000013,
+              "width": 5.37500009,
+              "height": 5.49999985,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3574_JPG.rf.wIAHCtpcRwajfhsEzKVK_x753_y2064_480x480.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 46.16458326,
+              "y": 49.76666678,
+              "width": 7.58541653,
+              "height": 9.34166658,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.8166668,
+              "y": 23.69166663,
+              "width": 14.99999993,
+              "height": 15.00000011,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 30.20833331,
+              "y": 41.04166686,
+              "width": 11.04166667,
+              "height": 12.29166672,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 27.29166645,
+              "y": 7.53125007,
+              "width": 10.00000007,
+              "height": 11.45833341,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.52708336,
+              "y": 1.31249983,
+              "width": 9.34374983,
+              "height": 10.44375017,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.41458328,
+              "y": 42.50000002,
+              "width": 11.66666669,
+              "height": 10.6250001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 92.81458313,
+              "y": 6.20625033,
+              "width": 7.18541687,
+              "height": 10.20833318,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.49999993,
+              "y": 29.73333325,
+              "width": 11.25000013,
+              "height": 11.24999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 59.79166661,
+              "y": 2.70833327,
+              "width": 12.29166672,
+              "height": 12.70833311,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.32499987,
+              "y": 4.19791683,
+              "width": 11.66666669,
+              "height": 11.66666687,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3776_JPG.rf.wMQegwr2p7FFeH6qaEQO_x580_y1445_480x480.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.58333341,
+              "y": 12.70833356,
+              "width": 9.58333351,
+              "height": 11.24999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 42.70833331,
+              "y": 0.0,
+              "width": 11.45833323,
+              "height": 9.16666686,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.08333329,
+              "y": 11.45833332,
+              "width": 10.83333321,
+              "height": 11.04166649,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 44.37499992,
+              "y": 43.54166655,
+              "width": 11.25000013,
+              "height": 13.12500003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 57.50000012,
+              "y": 22.40416654,
+              "width": 9.37500005,
+              "height": 10.83333356,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 480,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 56.66666665,
+              "y": 2.9166665,
+              "width": 10.00000007,
+              "height": 12.08333326,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3832_JPG.rf.1KfP1OwIUFBC3otNDZfC_x896_y0_800x800.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.75000008,
+              "y": 59.0000001,
+              "width": 7.24999996,
+              "height": 7.87500002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 14.12500005,
+              "y": 26.00000007,
+              "width": 7.99999999,
+              "height": 9.00000007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 93.24999992,
+              "y": 23.12500007,
+              "width": 6.625,
+              "height": 8.62500016,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.99999997,
+              "y": 50.00000019,
+              "width": 7.12500009,
+              "height": 7.12499988,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 60.7500001,
+              "y": 88.4999999,
+              "width": 7.87499991,
+              "height": 8.74999991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3689_JPG.rf.K551MmZYe6dCIohbTRPc_x672_y325_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 49.609375,
+              "y": 46.77734379,
+              "width": 6.15234368,
+              "height": 6.44531244,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.15625001,
+              "y": 34.96093743,
+              "width": 6.24999999,
+              "height": 6.25000007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.08593758,
+              "y": 63.28125001,
+              "width": 5.85937492,
+              "height": 6.05468745,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 4.49218748,
+              "y": 84.86328122,
+              "width": 5.95703123,
+              "height": 5.95703115,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.92187502,
+              "y": 74.12109376,
+              "width": 7.51953118,
+              "height": 6.73828137,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.07812492,
+              "y": 67.08984359,
+              "width": 6.05468754,
+              "height": 7.12890636,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3574_JPG.rf.wIAHCtpcRwajfhsEzKVK_x82_y0_800x800.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.87500014,
+              "y": 58.49999995,
+              "width": 6.49999992,
+              "height": 7.50000011,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 40.87500003,
+              "y": 53.87500015,
+              "width": 6.49999992,
+              "height": 7.62499987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 85.12499992,
+              "width": 1.74999998,
+              "height": 7.50000011,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 46.99999994,
+              "y": 33.87500009,
+              "width": 6.00000004,
+              "height": 7.00000012,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 91.12500005,
+              "y": 46.62500004,
+              "width": 7.12500009,
+              "height": 7.24999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 13.87499994,
+              "y": 8.9999999,
+              "width": 5.25000001,
+              "height": 6.00000015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3572_JPG.rf.iipHPyEBo1BT0Q3TIj7P_x158_y0_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 16.11328121,
+              "y": -1e-08,
+              "width": 6.05468754,
+              "height": 5.66406247,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.1679688,
+              "y": 39.2578124,
+              "width": 5.66406247,
+              "height": 6.25000007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.27734366,
+              "y": 54.68749997,
+              "width": 5.76171877,
+              "height": 6.54296875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 60.25390631,
+              "y": 88.57421882,
+              "width": 5.66406247,
+              "height": 6.05468745,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 90.91796865,
+              "y": 87.30468754,
+              "width": 6.3476563,
+              "height": 6.25000007,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 1.95312497,
+              "y": 86.62109374,
+              "width": 5.85937492,
+              "height": 5.56640616,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 2.0507812,
+              "y": 80.46874999,
+              "width": 5.56640632,
+              "height": 5.85937508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3716_JPG.rf.3qz9RSGglnHV58FebgkI_x0_y819_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 8e-08,
+              "y": 94.43359371,
+              "width": 3.51562498,
+              "height": 4.9804688,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 4.0039062,
+              "y": 91.99218734,
+              "width": 4.88281249,
+              "height": 5.4687501,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 83.98437497,
+              "y": 10.8398437,
+              "width": 4.39453127,
+              "height": 4.39453119,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 50.19531255,
+              "y": 25.29296878,
+              "width": 4.29687496,
+              "height": 4.58984381,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.53124995,
+              "y": 41.99218762,
+              "width": 4.0039062,
+              "height": 4.88281249,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.53906253,
+              "y": 11.91406247,
+              "width": 4.68750003,
+              "height": 5.07812511,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.85156248,
+              "y": 40.8203124,
+              "width": 4.29687496,
+              "height": 4.88281249,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3776_JPG.rf.wMQegwr2p7FFeH6qaEQO_x473_y0_640x640.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 57.3437499,
+              "y": 78.90624988,
+              "width": 7.03125004,
+              "height": 7.96875008,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 62.03124983,
+              "y": 34.53124993,
+              "width": 8.90625012,
+              "height": 9.06249994,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.34375013,
+              "y": 67.18749991,
+              "width": 8.12499991,
+              "height": 8.12500017,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.06250008,
+              "y": 32.34374999,
+              "width": 7.81249998,
+              "height": 8.43749996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 53.12499999,
+              "y": 0.0,
+              "width": 8.4375001,
+              "height": 6.40624992,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.15625004,
+              "y": 32.65624978,
+              "width": 9.68750006,
+              "height": 8.75000015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 94.21875006,
+              "y": 94.53125024,
+              "width": 5.78124994,
+              "height": 5.46874977,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3703_JPG.rf.hdKWfQ7JZs5h6wGRwVDQ_x0_y1947_320x320.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 1.66875005,
+              "y": 33.0218755,
+              "width": 14.37500026,
+              "height": 15.31249977,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.87499996,
+              "y": 41.56250009,
+              "width": 17.50000004,
+              "height": 16.25000034,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 75.00000002,
+              "y": 30.62500019,
+              "width": 13.74999988,
+              "height": 16.87499992,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 38.43749978,
+              "y": 41.87499948,
+              "width": 15.93750015,
+              "height": 16.25000034,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 43.64687482,
+              "y": 71.77187481,
+              "width": 12.39062514,
+              "height": 12.39375029,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 54.2749998,
+              "y": 81.25312512,
+              "width": 15.09999998,
+              "height": 13.54062523,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 320,
+            "original_height": 320,
+            "image_rotation": 0,
+            "value": {
+              "x": 34.06249977,
+              "y": 60.62500014,
+              "width": 12.60000005,
+              "height": 12.39375029,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3893_JPG.rf.4kYZSxdjid8t9JMwKR9D_x672_y819_1024x1024.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.1679688,
+              "y": 99.21874988,
+              "width": 6.15234368,
+              "height": 0.78125011,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 95.70312499,
+              "width": 4.39453126,
+              "height": 4.29687501,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.55859367,
+              "y": 29.10156249,
+              "width": 6.3476563,
+              "height": 7.42187504,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.80078131,
+              "y": 21.0937501,
+              "width": 6.24999999,
+              "height": 6.54296875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 94.04296877,
+              "y": 91.69921878,
+              "width": 5.85937492,
+              "height": 6.73828137,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1024,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.37890634,
+              "y": 26.95312505,
+              "width": 5.85937492,
+              "height": 5.27343748,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3879_JPG.rf.RFfs6kOluPSKSdaCXdEE_x494_y1309_640x640.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 55.62500005,
+              "y": 58.75000008,
+              "width": 8.90625012,
+              "height": 8.59375006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.18749987,
+              "y": 28.90625022,
+              "width": 7.96875008,
+              "height": 8.28124987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 45.15624992,
+              "y": 45.46875015,
+              "width": 9.68750006,
+              "height": 8.90624985,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 42.03125015,
+              "y": 0.0,
+              "width": 9.37499987,
+              "height": 6.24999976,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 27.96874994,
+              "y": 18.59375011,
+              "width": 8.1249999,
+              "height": 8.12500017,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 26.09374998,
+              "y": 10.00000005,
+              "width": 9.37499987,
+              "height": 9.37500013,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box7",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 71.24999989,
+              "y": 95.62500004,
+              "width": 7.81249998,
+              "height": 4.37499996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.96875,
+              "y": 2.03124979,
+              "width": 8.75000002,
+              "height": 8.75000015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box9",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.50000012,
+              "y": 42.50000014,
+              "width": 7.65624988,
+              "height": 8.28124987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box10",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 640,
+            "original_height": 640,
+            "image_rotation": 0,
+            "value": {
+              "x": 59.84374997,
+              "y": 43.90625,
+              "width": 8.4375001,
+              "height": 7.65624989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/train/_MG_3837_JPG.rf.X33iQjwF69O6yQUleFNt_x0_y1280_800x800.png"
+    },
+    "predictions": [
+      {
+        "model_version": "existing-yolo-labels",
+        "result": [
+          {
+            "id": "box1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 30.99999998,
+              "y": 61.66750014,
+              "width": 7.90624998,
+              "height": 6.42624989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 75.00000002,
+              "y": 90.87500005,
+              "width": 7.00000002,
+              "height": 7.74999994,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box3",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 83.12500008,
+              "y": 88.25000004,
+              "width": 6.625,
+              "height": 6.74999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          },
+          {
+            "id": "box4",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 61.12499996,
+              "y": 69.74999992,
+              "width": 6.49999992,
+              "height": 7.62499987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "unhealthy"
+              ]
+            }
+          },
+          {
+            "id": "box5",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 800,
+            "original_height": 800,
+            "image_rotation": 0,
+            "value": {
+              "x": 61.12499996,
+              "y": 69.74999992,
+              "width": 6.49999992,
+              "height": 7.62499987,
+              "rotation": 0,
+              "rectanglelabels": [
+                "healthy"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

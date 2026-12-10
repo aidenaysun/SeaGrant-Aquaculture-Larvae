@@ -1,0 +1,7 @@
+path: /home/aaysun/dev/UROP/SeaGrant/MIT-Aquaculture-Larvae-V2/Crop/larvae-yolo-tiles
+names:
+- healthy
+- unhealthy
+train: images/train
+val: images/val
+test: images/test
