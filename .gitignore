@@ -1,9 +1,8 @@
 .venv/
 __pycache__/
 .env
-annotated_images/
 *.pt
 larvae-yolo-90/
 UROP-Fall-2026-Aiden-90.coco/
 .vscode/
-larvae-yolo-tiles/
+Data-Labeling/annotated_images/*.json
